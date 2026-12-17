@@ -1,0 +1,12 @@
+{
+  "name": "wbiztool",
+  "displayName": "WbizTool",
+  "description": "Send WhatsApp and Telegram messages from your own number, answer your WbizTool inbox chats and manage reminders, after a preview.",
+  "version": "1.0.0",
+  "logo": ".antigravity-plugin/logo.png",
+  "author": { "name": "WbizTool", "url": "https://wbiztool.com/" },
+  "homepage": "https://wbiztool.com/docs/mcp/",
+  "repository": "https://github.com/wbiztool/gemini-cli-wbiztool",
+  "license": "MIT",
+  "keywords": ["whatsapp", "telegram", "mcp", "messaging", "inbox"]
+}

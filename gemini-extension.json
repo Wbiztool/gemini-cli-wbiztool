@@ -1,0 +1,9 @@
+{
+  "name": "wbiztool",
+  "version": "1.0.0",
+  "description": "Send WhatsApp and Telegram messages from your own number, answer your WbizTool inbox chats and manage reminders, after a preview.",
+  "mcpServers": {
+    "wbiztool": { "httpUrl": "https://mcp.wbiztool.com/mcp" }
+  },
+  "contextFileName": "GEMINI.md"
+}
